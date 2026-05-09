@@ -1,0 +1,24 @@
+[package]
+name = "RSNES"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pixels = "0.15.0"
+bitflags = "2.11.1"
+log = "0.4.29"
+corosensei = "0.3.3"
+i24 = "2.3.3"
+bnum = { version = "0.14.4", features = ["serde", "rand", "numtraits"] }
+bitfield-struct = "0.13.0"
+serde = { version = "1.0.228", features = ["alloc", "derive"] }
+cpal = "0.17.3"
+winit = "0.30.13"
+winit_input_helper = "0.17.0"
+colog = "1.4.0"
+crossbeam-channel = "0.5.15"
+rfd = "0.17.2"
+iced = { version = "0.14.0", features = ["image", "advanced"] }
+iced_aw = { version = "0.14.1", features = ["menu"] }
+tracing = "0.1.44"
+tracing-subscriber = "0.3.23"
